@@ -1,0 +1,101 @@
+<HTML>
+<HEAD>
+<link rel="stylesheet" href="miginigi.css">
+  <meta charset="utf-8" />
+  <meta name="KeyWords" content="??????"/>
+  <link rel="icon" type="image/x-icon" href="??????????">
+  <TITLE>Ke ste člani</TITLE>
+</HEAD>
+<BODY BGCOLOR=white>
+<div class="announcement">
+    𝑲𝑬 𝑺𝑻𝑬 Ć𝑳𝑨𝑵𝑰 Ž𝑰𝑮𝑨
+    <br>
+     𝑲𝑳𝑬 𝑫𝑬𝑱𝑻𝑬 𝑺𝑬 𝑵𝑨𝑹𝑶Č𝑻
+</div>
+
+<!-- Animiran naslov -->
+<h1 class="reveal">
+    FRESH CUT.<br>
+    <span>FRESH LOOK</span>
+	<br>
+	<span>USE BOJO ZA TABO LETELE</span>
+</h1>
+
+<!-- Animirana kartica -->
+<div class="service-card reveal">
+    <h2>FADE HAIRCUT</h2>
+    <p>Clean cuts. Sharp details.</p>
+    <span>5 €</span>
+</div>
+
+<!-- Animiran gumb -->
+<a href="https://www.snapchat.com/add/zigica44"
+   class="gold-button">
+   REZERVIRAJ TERMIN ↗
+</a>
+<section class="booking" id="narocanje">
+
+    <p class="eyebrow">ŽIGA CUTS — BOOKING</p>
+    <h2>BOOK YOUR <span>FRESH CUT.</span></h2>
+
+    <div class="booking-box">
+
+        <h3>Kaj želiš?</h3>
+
+        <div class="options">
+            <label>
+                <input type="radio" name="cut" value="Low Fade">
+                <span>Low Fade</span>
+            </label>
+
+            <label>
+                <input type="radio" name="cut" value="Mid Fade">
+                <span>Mid Fade</span>
+            </label>
+
+            <label>
+                <input type="radio" name="cut" value="High Fade">
+                <span>High Fade</span>
+            </label>
+
+            <label>
+                <input type="radio" name="cut" value="Taper Fade">
+                <span>Taper Fade</span>
+            </label>
+
+            <label>
+                <input type="radio" name="cut" value="Other">
+                <span>Drugo</span>
+            </label>
+        </div>
+
+        <h3>Kdaj želiš termin?</h3>
+
+        <input type="date" id="bookingDate">
+
+        <select id="bookingTime">
+            <option value="">Izberi uro</option>
+            <option>14:00</option>
+            <option>15:00</option>
+            <option>16:00</option>
+            <option>17:00</option>
+            <option>18:00</option>
+			<option>19:00</option>
+        </select>
+
+        <input type="text" id="customerName"
+               placeholder="Tvoje ime">
+
+        <button onclick="sendBooking()" class="gold-button">
+            POŠLJI NAROČILO ↗
+        </button>
+
+        <p class="booking-note">
+            Cena striženja: 5 €
+        </p>
+
+    </div>
+</section>
+</BODY>
+<script src="migi.js"></script>
+</HTML>

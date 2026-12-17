@@ -1,0 +1,280 @@
+.announcement {
+    background: #111;
+    color: #d6b46a;
+    border: 2px solid #d6b46a;
+    border-radius: 12px;
+    padding: 25px;
+    max-width: 450px;
+    margin: 30px auto;
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 1.8;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Fade-in ob scrollanju */
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Animacija naslova */
+h1 {
+    animation: titleAppear 1s ease forwards;
+}
+
+@keyframes titleAppear {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Zlata barva naslova */
+h1 span {
+    color: #c9a45c;
+}
+
+/* Hover animacija kartic */
+.service-card {
+    transition: 
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        background 0.35s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: #c9a45c;
+    background: #1c1b18;
+}
+
+/* Gumb */
+.gold-button {
+    display: inline-block;
+    background: #c9a45c;
+    color: #111;
+    padding: 15px 25px;
+    text-decoration: none;
+    transition: 
+        transform 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.gold-button:hover {
+    transform: translateY(-4px);
+    background: #e0bd7d;
+    box-shadow: 0 8px 25px #c9a45c35;
+}
+
+/* Nežna animacija zlatega sijaja */
+@keyframes goldGlow {
+    0%, 100% {
+        box-shadow: 0 0 5px #c9a45c20;
+    }
+
+    50% {
+        box-shadow: 0 0 18px #c9a45c55;
+    }
+}
+
+.gold-button {
+    animation: goldGlow 3s infinite ease-in-out;
+}
+
+/* Upoštevaj uporabnike, ki želijo manj animacij */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}.booking {
+    padding: 100px 20px;
+    background: #10100f;
+    text-align: center;
+}
+
+.booking h2 {
+    font-size: 45px;
+    color: white;
+    margin: 20px 0 40px;
+}
+
+.booking h2 span {
+    color: #c9a45c;
+}
+
+.booking-box {
+    max-width: 550px;
+    margin: auto;
+    padding: 35px;
+    background: #1a1916;
+    border: 1px solid #c9a45c55;
+    text-align: left;
+}
+
+.booking-box h3 {
+    color: #c9a45c;
+    margin: 25px 0 15px;
+}
+
+.options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.options input {
+    display: none;
+}
+
+.options span {
+    display: block;
+    padding: 12px 18px;
+    border: 1px solid #514632;
+    color: white;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.options input:checked + span {
+    background: #c9a45c;
+    color: #111;
+    border-color: #c9a45c;
+}
+
+.options span:hover {
+    border-color: #c9a45c;
+}
+
+.booking-box input[type="date"],
+.booking-box input[type="text"],
+.booking-box select {
+    width: 100%;
+    padding: 14px;
+    margin: 8px 0;
+    background: #25231e;
+    color: white;
+    border: 1px solid #514632;
+}
+
+.booking-box input:focus,
+.booking-box select:focus {
+    outline: none;
+    border-color: #c9a45c;
+}
+
+.gold-button {
+    width: 100%;
+    padding: 17px;
+    margin-top: 20px;
+    background: #c9a45c;
+    color: #111;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.gold-button:hover {
+    background: #e3c17d;
+    transform: translateY(-3px);
+}
+
+.booking-note {
+    text-align: center;
+    color: #c9a45c;
+    margin-top: 18px;
+}/* GLAVNI BOOKING KVADRAT */
+
+.booking-box {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #c9a45c55;
+
+    opacity: 0;
+    transform: translateY(35px) scale(0.97);
+
+    animation: bookingAppear 1s ease forwards;
+
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+/* Pojav kvadrata */
+
+@keyframes bookingAppear {
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Hover efekt */
+
+.booking-box:hover {
+    transform: translateY(-7px);
+    border-color: #c9a45c;
+    box-shadow: 0 15px 45px #c9a45c18;
+}
+
+/* Nežen zlati sijaj na vrhu */
+
+.booking-box::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #e5c27e,
+        transparent
+    );
+
+    animation: goldLine 4s ease-in-out infinite;
+}
+
+@keyframes goldLine {
+    0% {
+        left: -100%;
+    }
+
+    60%, 100% {
+        left: 100%;
+    }
+}
